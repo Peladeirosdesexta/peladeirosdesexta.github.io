@@ -1,0 +1,1226 @@
+{
+  "checks": 304,
+  "passed": 304,
+  "failed": 0,
+  "report": [
+    {
+      "label": "Rodadas",
+      "ok": true
+    },
+    {
+      "label": "Jogadores",
+      "ok": true
+    },
+    {
+      "label": "Gols",
+      "ok": true
+    },
+    {
+      "label": "Assistências",
+      "ok": true
+    },
+    {
+      "label": "Nando: j",
+      "ok": true
+    },
+    {
+      "label": "Nando: v",
+      "ok": true
+    },
+    {
+      "label": "Nando: e",
+      "ok": true
+    },
+    {
+      "label": "Nando: d",
+      "ok": true
+    },
+    {
+      "label": "Nando: g",
+      "ok": true
+    },
+    {
+      "label": "Nando: a",
+      "ok": true
+    },
+    {
+      "label": "Nando: pts",
+      "ok": true
+    },
+    {
+      "label": "Nando: sg",
+      "ok": true
+    },
+    {
+      "label": "Nando: maxPts",
+      "ok": true
+    },
+    {
+      "label": "Dino: j",
+      "ok": true
+    },
+    {
+      "label": "Dino: v",
+      "ok": true
+    },
+    {
+      "label": "Dino: e",
+      "ok": true
+    },
+    {
+      "label": "Dino: d",
+      "ok": true
+    },
+    {
+      "label": "Dino: g",
+      "ok": true
+    },
+    {
+      "label": "Dino: a",
+      "ok": true
+    },
+    {
+      "label": "Dino: pts",
+      "ok": true
+    },
+    {
+      "label": "Dino: sg",
+      "ok": true
+    },
+    {
+      "label": "Dino: maxPts",
+      "ok": true
+    },
+    {
+      "label": "Ícaro: j",
+      "ok": true
+    },
+    {
+      "label": "Ícaro: v",
+      "ok": true
+    },
+    {
+      "label": "Ícaro: e",
+      "ok": true
+    },
+    {
+      "label": "Ícaro: d",
+      "ok": true
+    },
+    {
+      "label": "Ícaro: g",
+      "ok": true
+    },
+    {
+      "label": "Ícaro: a",
+      "ok": true
+    },
+    {
+      "label": "Ícaro: pts",
+      "ok": true
+    },
+    {
+      "label": "Ícaro: sg",
+      "ok": true
+    },
+    {
+      "label": "Ícaro: maxPts",
+      "ok": true
+    },
+    {
+      "label": "Miro: j",
+      "ok": true
+    },
+    {
+      "label": "Miro: v",
+      "ok": true
+    },
+    {
+      "label": "Miro: e",
+      "ok": true
+    },
+    {
+      "label": "Miro: d",
+      "ok": true
+    },
+    {
+      "label": "Miro: g",
+      "ok": true
+    },
+    {
+      "label": "Miro: a",
+      "ok": true
+    },
+    {
+      "label": "Miro: pts",
+      "ok": true
+    },
+    {
+      "label": "Miro: sg",
+      "ok": true
+    },
+    {
+      "label": "Miro: maxPts",
+      "ok": true
+    },
+    {
+      "label": "Cadu: j",
+      "ok": true
+    },
+    {
+      "label": "Cadu: v",
+      "ok": true
+    },
+    {
+      "label": "Cadu: e",
+      "ok": true
+    },
+    {
+      "label": "Cadu: d",
+      "ok": true
+    },
+    {
+      "label": "Cadu: g",
+      "ok": true
+    },
+    {
+      "label": "Cadu: a",
+      "ok": true
+    },
+    {
+      "label": "Cadu: pts",
+      "ok": true
+    },
+    {
+      "label": "Cadu: sg",
+      "ok": true
+    },
+    {
+      "label": "Cadu: maxPts",
+      "ok": true
+    },
+    {
+      "label": "Elo: j",
+      "ok": true
+    },
+    {
+      "label": "Elo: v",
+      "ok": true
+    },
+    {
+      "label": "Elo: e",
+      "ok": true
+    },
+    {
+      "label": "Elo: d",
+      "ok": true
+    },
+    {
+      "label": "Elo: g",
+      "ok": true
+    },
+    {
+      "label": "Elo: a",
+      "ok": true
+    },
+    {
+      "label": "Elo: pts",
+      "ok": true
+    },
+    {
+      "label": "Elo: sg",
+      "ok": true
+    },
+    {
+      "label": "Elo: maxPts",
+      "ok": true
+    },
+    {
+      "label": "Hugo: j",
+      "ok": true
+    },
+    {
+      "label": "Hugo: v",
+      "ok": true
+    },
+    {
+      "label": "Hugo: e",
+      "ok": true
+    },
+    {
+      "label": "Hugo: d",
+      "ok": true
+    },
+    {
+      "label": "Hugo: g",
+      "ok": true
+    },
+    {
+      "label": "Hugo: a",
+      "ok": true
+    },
+    {
+      "label": "Hugo: pts",
+      "ok": true
+    },
+    {
+      "label": "Hugo: sg",
+      "ok": true
+    },
+    {
+      "label": "Hugo: maxPts",
+      "ok": true
+    },
+    {
+      "label": "Bento: j",
+      "ok": true
+    },
+    {
+      "label": "Bento: v",
+      "ok": true
+    },
+    {
+      "label": "Bento: e",
+      "ok": true
+    },
+    {
+      "label": "Bento: d",
+      "ok": true
+    },
+    {
+      "label": "Bento: g",
+      "ok": true
+    },
+    {
+      "label": "Bento: a",
+      "ok": true
+    },
+    {
+      "label": "Bento: pts",
+      "ok": true
+    },
+    {
+      "label": "Bento: sg",
+      "ok": true
+    },
+    {
+      "label": "Bento: maxPts",
+      "ok": true
+    },
+    {
+      "label": "Otto: j",
+      "ok": true
+    },
+    {
+      "label": "Otto: v",
+      "ok": true
+    },
+    {
+      "label": "Otto: e",
+      "ok": true
+    },
+    {
+      "label": "Otto: d",
+      "ok": true
+    },
+    {
+      "label": "Otto: g",
+      "ok": true
+    },
+    {
+      "label": "Otto: a",
+      "ok": true
+    },
+    {
+      "label": "Otto: pts",
+      "ok": true
+    },
+    {
+      "label": "Otto: sg",
+      "ok": true
+    },
+    {
+      "label": "Otto: maxPts",
+      "ok": true
+    },
+    {
+      "label": "Atlas: j",
+      "ok": true
+    },
+    {
+      "label": "Atlas: v",
+      "ok": true
+    },
+    {
+      "label": "Atlas: e",
+      "ok": true
+    },
+    {
+      "label": "Atlas: d",
+      "ok": true
+    },
+    {
+      "label": "Atlas: g",
+      "ok": true
+    },
+    {
+      "label": "Atlas: a",
+      "ok": true
+    },
+    {
+      "label": "Atlas: pts",
+      "ok": true
+    },
+    {
+      "label": "Atlas: sg",
+      "ok": true
+    },
+    {
+      "label": "Atlas: maxPts",
+      "ok": true
+    },
+    {
+      "label": "Léo: j",
+      "ok": true
+    },
+    {
+      "label": "Léo: v",
+      "ok": true
+    },
+    {
+      "label": "Léo: e",
+      "ok": true
+    },
+    {
+      "label": "Léo: d",
+      "ok": true
+    },
+    {
+      "label": "Léo: g",
+      "ok": true
+    },
+    {
+      "label": "Léo: a",
+      "ok": true
+    },
+    {
+      "label": "Léo: pts",
+      "ok": true
+    },
+    {
+      "label": "Léo: sg",
+      "ok": true
+    },
+    {
+      "label": "Léo: maxPts",
+      "ok": true
+    },
+    {
+      "label": "Félix: j",
+      "ok": true
+    },
+    {
+      "label": "Félix: v",
+      "ok": true
+    },
+    {
+      "label": "Félix: e",
+      "ok": true
+    },
+    {
+      "label": "Félix: d",
+      "ok": true
+    },
+    {
+      "label": "Félix: g",
+      "ok": true
+    },
+    {
+      "label": "Félix: a",
+      "ok": true
+    },
+    {
+      "label": "Félix: pts",
+      "ok": true
+    },
+    {
+      "label": "Félix: sg",
+      "ok": true
+    },
+    {
+      "label": "Félix: maxPts",
+      "ok": true
+    },
+    {
+      "label": "José: j",
+      "ok": true
+    },
+    {
+      "label": "José: v",
+      "ok": true
+    },
+    {
+      "label": "José: e",
+      "ok": true
+    },
+    {
+      "label": "José: d",
+      "ok": true
+    },
+    {
+      "label": "José: g",
+      "ok": true
+    },
+    {
+      "label": "José: a",
+      "ok": true
+    },
+    {
+      "label": "José: pts",
+      "ok": true
+    },
+    {
+      "label": "José: sg",
+      "ok": true
+    },
+    {
+      "label": "José: maxPts",
+      "ok": true
+    },
+    {
+      "label": "Kiko: j",
+      "ok": true
+    },
+    {
+      "label": "Kiko: v",
+      "ok": true
+    },
+    {
+      "label": "Kiko: e",
+      "ok": true
+    },
+    {
+      "label": "Kiko: d",
+      "ok": true
+    },
+    {
+      "label": "Kiko: g",
+      "ok": true
+    },
+    {
+      "label": "Kiko: a",
+      "ok": true
+    },
+    {
+      "label": "Kiko: pts",
+      "ok": true
+    },
+    {
+      "label": "Kiko: sg",
+      "ok": true
+    },
+    {
+      "label": "Kiko: maxPts",
+      "ok": true
+    },
+    {
+      "label": "Giba: j",
+      "ok": true
+    },
+    {
+      "label": "Giba: v",
+      "ok": true
+    },
+    {
+      "label": "Giba: e",
+      "ok": true
+    },
+    {
+      "label": "Giba: d",
+      "ok": true
+    },
+    {
+      "label": "Giba: g",
+      "ok": true
+    },
+    {
+      "label": "Giba: a",
+      "ok": true
+    },
+    {
+      "label": "Giba: pts",
+      "ok": true
+    },
+    {
+      "label": "Giba: sg",
+      "ok": true
+    },
+    {
+      "label": "Giba: maxPts",
+      "ok": true
+    },
+    {
+      "label": "Paco: j",
+      "ok": true
+    },
+    {
+      "label": "Paco: v",
+      "ok": true
+    },
+    {
+      "label": "Paco: e",
+      "ok": true
+    },
+    {
+      "label": "Paco: d",
+      "ok": true
+    },
+    {
+      "label": "Paco: g",
+      "ok": true
+    },
+    {
+      "label": "Paco: a",
+      "ok": true
+    },
+    {
+      "label": "Paco: pts",
+      "ok": true
+    },
+    {
+      "label": "Paco: sg",
+      "ok": true
+    },
+    {
+      "label": "Paco: maxPts",
+      "ok": true
+    },
+    {
+      "label": "2026-09-04: placar",
+      "ok": true
+    },
+    {
+      "label": "2026-09-04: iep",
+      "ok": true
+    },
+    {
+      "label": "2026-09-04: liderA",
+      "ok": true
+    },
+    {
+      "label": "2026-09-04: liderB",
+      "ok": true
+    },
+    {
+      "label": "2026-09-04: empate",
+      "ok": true
+    },
+    {
+      "label": "2026-09-04: empates e viradas",
+      "ok": true
+    },
+    {
+      "label": "2026-09-11: placar",
+      "ok": true
+    },
+    {
+      "label": "2026-09-11: iep",
+      "ok": true
+    },
+    {
+      "label": "2026-09-11: liderA",
+      "ok": true
+    },
+    {
+      "label": "2026-09-11: liderB",
+      "ok": true
+    },
+    {
+      "label": "2026-09-11: empate",
+      "ok": true
+    },
+    {
+      "label": "2026-09-11: empates e viradas",
+      "ok": true
+    },
+    {
+      "label": "2026-09-18: placar",
+      "ok": true
+    },
+    {
+      "label": "2026-09-18: iep",
+      "ok": true
+    },
+    {
+      "label": "2026-09-18: liderA",
+      "ok": true
+    },
+    {
+      "label": "2026-09-18: liderB",
+      "ok": true
+    },
+    {
+      "label": "2026-09-18: empate",
+      "ok": true
+    },
+    {
+      "label": "2026-09-18: empates e viradas",
+      "ok": true
+    },
+    {
+      "label": "2026-09-25: placar",
+      "ok": true
+    },
+    {
+      "label": "2026-09-25: iep",
+      "ok": true
+    },
+    {
+      "label": "2026-09-25: liderA",
+      "ok": true
+    },
+    {
+      "label": "2026-09-25: liderB",
+      "ok": true
+    },
+    {
+      "label": "2026-09-25: empate",
+      "ok": true
+    },
+    {
+      "label": "2026-09-25: empates e viradas",
+      "ok": true
+    },
+    {
+      "label": "2026-10-02: placar",
+      "ok": true
+    },
+    {
+      "label": "2026-10-02: iep",
+      "ok": true
+    },
+    {
+      "label": "2026-10-02: liderA",
+      "ok": true
+    },
+    {
+      "label": "2026-10-02: liderB",
+      "ok": true
+    },
+    {
+      "label": "2026-10-02: empate",
+      "ok": true
+    },
+    {
+      "label": "2026-10-02: empates e viradas",
+      "ok": true
+    },
+    {
+      "label": "2026-10-09: placar",
+      "ok": true
+    },
+    {
+      "label": "2026-10-09: iep",
+      "ok": true
+    },
+    {
+      "label": "2026-10-09: liderA",
+      "ok": true
+    },
+    {
+      "label": "2026-10-09: liderB",
+      "ok": true
+    },
+    {
+      "label": "2026-10-09: empate",
+      "ok": true
+    },
+    {
+      "label": "2026-10-09: empates e viradas",
+      "ok": true
+    },
+    {
+      "label": "2026-10-16: placar",
+      "ok": true
+    },
+    {
+      "label": "2026-10-16: iep",
+      "ok": true
+    },
+    {
+      "label": "2026-10-16: liderA",
+      "ok": true
+    },
+    {
+      "label": "2026-10-16: liderB",
+      "ok": true
+    },
+    {
+      "label": "2026-10-16: empate",
+      "ok": true
+    },
+    {
+      "label": "2026-10-16: empates e viradas",
+      "ok": true
+    },
+    {
+      "label": "2026-10-23: placar",
+      "ok": true
+    },
+    {
+      "label": "2026-10-23: iep",
+      "ok": true
+    },
+    {
+      "label": "2026-10-23: liderA",
+      "ok": true
+    },
+    {
+      "label": "2026-10-23: liderB",
+      "ok": true
+    },
+    {
+      "label": "2026-10-23: empate",
+      "ok": true
+    },
+    {
+      "label": "2026-10-23: empates e viradas",
+      "ok": true
+    },
+    {
+      "label": "2026-10-30: placar",
+      "ok": true
+    },
+    {
+      "label": "2026-10-30: iep",
+      "ok": true
+    },
+    {
+      "label": "2026-10-30: liderA",
+      "ok": true
+    },
+    {
+      "label": "2026-10-30: liderB",
+      "ok": true
+    },
+    {
+      "label": "2026-10-30: empate",
+      "ok": true
+    },
+    {
+      "label": "2026-10-30: empates e viradas",
+      "ok": true
+    },
+    {
+      "label": "2026-11-06: placar",
+      "ok": true
+    },
+    {
+      "label": "2026-11-06: iep",
+      "ok": true
+    },
+    {
+      "label": "2026-11-06: liderA",
+      "ok": true
+    },
+    {
+      "label": "2026-11-06: liderB",
+      "ok": true
+    },
+    {
+      "label": "2026-11-06: empate",
+      "ok": true
+    },
+    {
+      "label": "2026-11-06: empates e viradas",
+      "ok": true
+    },
+    {
+      "label": "Zero Grau: partidas excluídas",
+      "ok": true
+    },
+    {
+      "label": "Zero Grau: Dino",
+      "ok": true
+    },
+    {
+      "label": "Zero Grau: Nando",
+      "ok": true
+    },
+    {
+      "label": "Zero Grau: Ícaro",
+      "ok": true
+    },
+    {
+      "label": "Zero Grau: Kiko",
+      "ok": true
+    },
+    {
+      "label": "Zero Grau: Miro",
+      "ok": true
+    },
+    {
+      "label": "Zero Grau: Hugo",
+      "ok": true
+    },
+    {
+      "label": "Zero Grau: Giba",
+      "ok": true
+    },
+    {
+      "label": "Zero Grau: Léo",
+      "ok": true
+    },
+    {
+      "label": "Zero Grau: Bento",
+      "ok": true
+    },
+    {
+      "label": "Zero Grau: José",
+      "ok": true
+    },
+    {
+      "label": "Zero Grau: Félix",
+      "ok": true
+    },
+    {
+      "label": "Zero Grau: Cadu",
+      "ok": true
+    },
+    {
+      "label": "Zero Grau: Otto",
+      "ok": true
+    },
+    {
+      "label": "Zero Grau: Atlas",
+      "ok": true
+    },
+    {
+      "label": "Zero Grau: Elo",
+      "ok": true
+    },
+    {
+      "label": "Defesa Ícaro: elegibilidade",
+      "ok": true
+    },
+    {
+      "label": "Defesa Ícaro: muralha",
+      "ok": true
+    },
+    {
+      "label": "Defesa Ícaro: brecha",
+      "ok": true
+    },
+    {
+      "label": "Defesa Ícaro: porta",
+      "ok": true
+    },
+    {
+      "label": "Defesa Ícaro: casinha",
+      "ok": true
+    },
+    {
+      "label": "Defesa Hugo: elegibilidade",
+      "ok": true
+    },
+    {
+      "label": "Defesa Hugo: muralha",
+      "ok": true
+    },
+    {
+      "label": "Defesa Hugo: brecha",
+      "ok": true
+    },
+    {
+      "label": "Defesa Hugo: porta",
+      "ok": true
+    },
+    {
+      "label": "Defesa Hugo: casinha",
+      "ok": true
+    },
+    {
+      "label": "Defesa Miro: elegibilidade",
+      "ok": true
+    },
+    {
+      "label": "Defesa Miro: muralha",
+      "ok": true
+    },
+    {
+      "label": "Defesa Miro: brecha",
+      "ok": true
+    },
+    {
+      "label": "Defesa Miro: porta",
+      "ok": true
+    },
+    {
+      "label": "Defesa Miro: casinha",
+      "ok": true
+    },
+    {
+      "label": "Defesa Cadu: elegibilidade",
+      "ok": true
+    },
+    {
+      "label": "Defesa Cadu: muralha",
+      "ok": true
+    },
+    {
+      "label": "Defesa Cadu: brecha",
+      "ok": true
+    },
+    {
+      "label": "Defesa Cadu: porta",
+      "ok": true
+    },
+    {
+      "label": "Defesa Cadu: casinha",
+      "ok": true
+    },
+    {
+      "label": "Defesa Elo: elegibilidade",
+      "ok": true
+    },
+    {
+      "label": "Defesa Elo: muralha",
+      "ok": true
+    },
+    {
+      "label": "Defesa Elo: brecha",
+      "ok": true
+    },
+    {
+      "label": "Defesa Elo: porta",
+      "ok": true
+    },
+    {
+      "label": "Defesa Elo: casinha",
+      "ok": true
+    },
+    {
+      "label": "Defesa Otto: elegibilidade",
+      "ok": true
+    },
+    {
+      "label": "Defesa Otto: muralha",
+      "ok": true
+    },
+    {
+      "label": "Defesa Otto: brecha",
+      "ok": true
+    },
+    {
+      "label": "Defesa Otto: porta",
+      "ok": true
+    },
+    {
+      "label": "Defesa Otto: casinha",
+      "ok": true
+    },
+    {
+      "label": "Defesa Kiko: elegibilidade",
+      "ok": true
+    },
+    {
+      "label": "Defesa Kiko: muralha",
+      "ok": true
+    },
+    {
+      "label": "Defesa Kiko: brecha",
+      "ok": true
+    },
+    {
+      "label": "Defesa Kiko: porta",
+      "ok": true
+    },
+    {
+      "label": "Defesa Kiko: casinha",
+      "ok": true
+    },
+    {
+      "label": "Defesa Dino: elegibilidade",
+      "ok": true
+    },
+    {
+      "label": "Defesa Dino: muralha",
+      "ok": true
+    },
+    {
+      "label": "Defesa Dino: brecha",
+      "ok": true
+    },
+    {
+      "label": "Defesa Dino: porta",
+      "ok": true
+    },
+    {
+      "label": "Defesa Dino: casinha",
+      "ok": true
+    },
+    {
+      "label": "Defesa Atlas: elegibilidade",
+      "ok": true
+    },
+    {
+      "label": "Defesa Atlas: muralha",
+      "ok": true
+    },
+    {
+      "label": "Defesa Atlas: brecha",
+      "ok": true
+    },
+    {
+      "label": "Defesa Atlas: porta",
+      "ok": true
+    },
+    {
+      "label": "Defesa Atlas: casinha",
+      "ok": true
+    },
+    {
+      "label": "Defesa Léo: elegibilidade",
+      "ok": true
+    },
+    {
+      "label": "Defesa Léo: muralha",
+      "ok": true
+    },
+    {
+      "label": "Defesa Léo: brecha",
+      "ok": true
+    },
+    {
+      "label": "Defesa Léo: porta",
+      "ok": true
+    },
+    {
+      "label": "Defesa Léo: casinha",
+      "ok": true
+    },
+    {
+      "label": "Defesa Bento: elegibilidade",
+      "ok": true
+    },
+    {
+      "label": "Defesa Bento: muralha",
+      "ok": true
+    },
+    {
+      "label": "Defesa Bento: brecha",
+      "ok": true
+    },
+    {
+      "label": "Defesa Bento: porta",
+      "ok": true
+    },
+    {
+      "label": "Defesa Bento: casinha",
+      "ok": true
+    },
+    {
+      "label": "Defesa Nando: elegibilidade",
+      "ok": true
+    },
+    {
+      "label": "Defesa Nando: muralha",
+      "ok": true
+    },
+    {
+      "label": "Defesa Nando: brecha",
+      "ok": true
+    },
+    {
+      "label": "Defesa Nando: porta",
+      "ok": true
+    },
+    {
+      "label": "Defesa Nando: casinha",
+      "ok": true
+    },
+    {
+      "label": "Defesa José: elegibilidade",
+      "ok": true
+    },
+    {
+      "label": "Defesa José: muralha",
+      "ok": true
+    },
+    {
+      "label": "Defesa José: brecha",
+      "ok": true
+    },
+    {
+      "label": "Defesa José: porta",
+      "ok": true
+    },
+    {
+      "label": "Defesa José: casinha",
+      "ok": true
+    },
+    {
+      "label": "Defesa Félix: elegibilidade",
+      "ok": true
+    },
+    {
+      "label": "Defesa Félix: muralha",
+      "ok": true
+    },
+    {
+      "label": "Defesa Félix: brecha",
+      "ok": true
+    },
+    {
+      "label": "Defesa Félix: porta",
+      "ok": true
+    },
+    {
+      "label": "Defesa Félix: casinha",
+      "ok": true
+    },
+    {
+      "label": "Defesa Giba: elegibilidade",
+      "ok": true
+    },
+    {
+      "label": "Defesa Giba: muralha",
+      "ok": true
+    },
+    {
+      "label": "Defesa Giba: brecha",
+      "ok": true
+    },
+    {
+      "label": "Defesa Giba: porta",
+      "ok": true
+    },
+    {
+      "label": "Defesa Giba: casinha",
+      "ok": true
+    },
+    {
+      "label": "Histórico de recordes",
+      "ok": true
+    },
+    {
+      "label": "Duplas de gol + assistência",
+      "ok": true
+    },
+    {
+      "label": "Importação rejeita datas duplicadas",
+      "ok": true
+    },
+    {
+      "label": "Importação rejeita minuto acima da duração",
+      "ok": true
+    },
+    {
+      "label": "Temporada sem jogos: todos zerados",
+      "ok": true
+    }
+  ],
+  "build": "AION_1_93_TESTE.zip",
+  "sha256": "bbb3021ced4a2fde482ab9910eee495975d0c4a2e5270f2f145bbff38c6f0a45",
+  "scope": "Motor extraído do ZIP, execução local sem rede. Não valida autenticação, regras reais do Firestore ou publicação."
+}

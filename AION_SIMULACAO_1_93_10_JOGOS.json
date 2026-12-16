@@ -1,0 +1,1008 @@
+{
+  "kind": "aion-demo-175",
+  "people": [
+    {
+      "pid": "r:demo-01",
+      "name": "Atlas"
+    },
+    {
+      "pid": "r:demo-02",
+      "name": "Bento"
+    },
+    {
+      "pid": "r:demo-03",
+      "name": "Cadu"
+    },
+    {
+      "pid": "r:demo-04",
+      "name": "Dino"
+    },
+    {
+      "pid": "r:demo-05",
+      "name": "Elo"
+    },
+    {
+      "pid": "r:demo-06",
+      "name": "Félix"
+    },
+    {
+      "pid": "r:demo-07",
+      "name": "Giba"
+    },
+    {
+      "pid": "r:demo-08",
+      "name": "Hugo"
+    },
+    {
+      "pid": "r:demo-09",
+      "name": "Ícaro"
+    },
+    {
+      "pid": "r:demo-10",
+      "name": "José"
+    },
+    {
+      "pid": "r:demo-11",
+      "name": "Kiko"
+    },
+    {
+      "pid": "r:demo-12",
+      "name": "Léo"
+    },
+    {
+      "pid": "r:demo-13",
+      "name": "Miro"
+    },
+    {
+      "pid": "r:demo-14",
+      "name": "Nando"
+    },
+    {
+      "pid": "r:demo-15",
+      "name": "Otto"
+    },
+    {
+      "pid": "r:demo-16",
+      "name": "Paco"
+    }
+  ],
+  "rounds": [
+    {
+      "date": "2026-09-04",
+      "format": 2,
+      "teams": {
+        "A": [
+          {
+            "id": "r:demo-09",
+            "name": "Ícaro"
+          },
+          {
+            "id": "r:demo-08",
+            "name": "Hugo"
+          },
+          {
+            "id": "r:demo-13",
+            "name": "Miro"
+          },
+          {
+            "id": "r:demo-03",
+            "name": "Cadu"
+          },
+          {
+            "id": "r:demo-05",
+            "name": "Elo"
+          },
+          {
+            "id": "r:demo-15",
+            "name": "Otto"
+          }
+        ],
+        "B": [
+          {
+            "id": "r:demo-11",
+            "name": "Kiko"
+          },
+          {
+            "id": "r:demo-04",
+            "name": "Dino"
+          },
+          {
+            "id": "r:demo-01",
+            "name": "Atlas"
+          },
+          {
+            "id": "r:demo-12",
+            "name": "Léo"
+          },
+          {
+            "id": "r:demo-02",
+            "name": "Bento"
+          },
+          {
+            "id": "r:demo-14",
+            "name": "Nando"
+          }
+        ]
+      },
+      "games": [
+        {
+          "pair": "AB",
+          "start": "19:00",
+          "end": "20:00",
+          "events": [
+            {
+              "team": "A",
+              "scorer": "r:demo-09",
+              "assist": "r:demo-08",
+              "minute": 5
+            },
+            {
+              "team": "B",
+              "scorer": "r:demo-11",
+              "assist": "r:demo-04",
+              "minute": 15
+            },
+            {
+              "team": "B",
+              "scorer": "r:demo-04",
+              "assist": "",
+              "minute": 25
+            },
+            {
+              "team": "A",
+              "scorer": "r:demo-08",
+              "assist": "r:demo-13",
+              "minute": 40
+            },
+            {
+              "team": "A",
+              "scorer": "r:demo-13",
+              "assist": "r:demo-03",
+              "minute": 55
+            }
+          ]
+        }
+      ],
+      "status": "finished"
+    },
+    {
+      "date": "2026-09-11",
+      "format": 2,
+      "teams": {
+        "A": [
+          {
+            "id": "r:demo-09",
+            "name": "Ícaro"
+          },
+          {
+            "id": "r:demo-11",
+            "name": "Kiko"
+          },
+          {
+            "id": "r:demo-12",
+            "name": "Léo"
+          },
+          {
+            "id": "r:demo-10",
+            "name": "José"
+          },
+          {
+            "id": "r:demo-04",
+            "name": "Dino"
+          },
+          {
+            "id": "r:demo-14",
+            "name": "Nando"
+          }
+        ],
+        "B": [
+          {
+            "id": "r:demo-08",
+            "name": "Hugo"
+          },
+          {
+            "id": "r:demo-05",
+            "name": "Elo"
+          },
+          {
+            "id": "r:demo-06",
+            "name": "Félix"
+          },
+          {
+            "id": "r:demo-03",
+            "name": "Cadu"
+          },
+          {
+            "id": "r:demo-15",
+            "name": "Otto"
+          },
+          {
+            "id": "r:demo-07",
+            "name": "Giba"
+          }
+        ]
+      },
+      "games": [
+        {
+          "pair": "AB",
+          "start": "19:00",
+          "end": "20:00",
+          "events": []
+        }
+      ],
+      "status": "finished"
+    },
+    {
+      "date": "2026-09-18",
+      "format": 2,
+      "teams": {
+        "A": [
+          {
+            "id": "r:demo-14",
+            "name": "Nando"
+          },
+          {
+            "id": "r:demo-09",
+            "name": "Ícaro"
+          },
+          {
+            "id": "r:demo-04",
+            "name": "Dino"
+          },
+          {
+            "id": "r:demo-12",
+            "name": "Léo"
+          },
+          {
+            "id": "r:demo-13",
+            "name": "Miro"
+          },
+          {
+            "id": "r:demo-05",
+            "name": "Elo"
+          }
+        ],
+        "B": [
+          {
+            "id": "r:demo-03",
+            "name": "Cadu"
+          },
+          {
+            "id": "r:demo-10",
+            "name": "José"
+          },
+          {
+            "id": "r:demo-07",
+            "name": "Giba"
+          },
+          {
+            "id": "r:demo-11",
+            "name": "Kiko"
+          },
+          {
+            "id": "r:demo-15",
+            "name": "Otto"
+          },
+          {
+            "id": "r:demo-01",
+            "name": "Atlas"
+          }
+        ]
+      },
+      "games": [
+        {
+          "pair": "AB",
+          "start": "19:00",
+          "end": "20:00",
+          "events": [
+            {
+              "team": "A",
+              "scorer": "r:demo-14",
+              "assist": "r:demo-09",
+              "minute": 8
+            },
+            {
+              "team": "A",
+              "scorer": "r:demo-09",
+              "assist": "r:demo-04",
+              "minute": 30
+            },
+            {
+              "team": "A",
+              "scorer": "r:demo-04",
+              "assist": "",
+              "minute": 59
+            }
+          ]
+        }
+      ],
+      "status": "finished"
+    },
+    {
+      "date": "2026-09-25",
+      "format": 2,
+      "teams": {
+        "A": [
+          {
+            "id": "r:demo-10",
+            "name": "José"
+          },
+          {
+            "id": "r:demo-06",
+            "name": "Félix"
+          },
+          {
+            "id": "r:demo-09",
+            "name": "Ícaro"
+          },
+          {
+            "id": "r:demo-12",
+            "name": "Léo"
+          },
+          {
+            "id": "r:demo-02",
+            "name": "Bento"
+          },
+          {
+            "id": "r:demo-13",
+            "name": "Miro"
+          }
+        ],
+        "B": [
+          {
+            "id": "r:demo-15",
+            "name": "Otto"
+          },
+          {
+            "id": "r:demo-14",
+            "name": "Nando"
+          },
+          {
+            "id": "r:demo-04",
+            "name": "Dino"
+          },
+          {
+            "id": "r:demo-03",
+            "name": "Cadu"
+          },
+          {
+            "id": "r:demo-05",
+            "name": "Elo"
+          },
+          {
+            "id": "r:demo-11",
+            "name": "Kiko"
+          }
+        ]
+      },
+      "games": [
+        {
+          "pair": "AB",
+          "start": "19:00",
+          "end": "20:00",
+          "events": [
+            {
+              "team": "B",
+              "scorer": "r:demo-15",
+              "assist": "r:demo-14",
+              "minute": 2
+            },
+            {
+              "team": "B",
+              "scorer": "r:demo-14",
+              "assist": "r:demo-04",
+              "minute": 8
+            },
+            {
+              "team": "B",
+              "scorer": "r:demo-04",
+              "assist": "",
+              "minute": 12
+            },
+            {
+              "team": "A",
+              "scorer": "r:demo-10",
+              "assist": "r:demo-06",
+              "minute": 60
+            }
+          ]
+        }
+      ],
+      "status": "finished"
+    },
+    {
+      "date": "2026-10-02",
+      "format": 2,
+      "teams": {
+        "A": [
+          {
+            "id": "r:demo-12",
+            "name": "Léo"
+          },
+          {
+            "id": "r:demo-04",
+            "name": "Dino"
+          },
+          {
+            "id": "r:demo-03",
+            "name": "Cadu"
+          },
+          {
+            "id": "r:demo-10",
+            "name": "José"
+          },
+          {
+            "id": "r:demo-02",
+            "name": "Bento"
+          },
+          {
+            "id": "r:demo-05",
+            "name": "Elo"
+          }
+        ],
+        "B": [
+          {
+            "id": "r:demo-11",
+            "name": "Kiko"
+          },
+          {
+            "id": "r:demo-06",
+            "name": "Félix"
+          },
+          {
+            "id": "r:demo-09",
+            "name": "Ícaro"
+          },
+          {
+            "id": "r:demo-08",
+            "name": "Hugo"
+          },
+          {
+            "id": "r:demo-13",
+            "name": "Miro"
+          },
+          {
+            "id": "r:demo-14",
+            "name": "Nando"
+          }
+        ]
+      },
+      "games": [
+        {
+          "pair": "AB",
+          "start": "19:00",
+          "end": "20:00",
+          "events": [
+            {
+              "team": "A",
+              "scorer": "r:demo-12",
+              "assist": "r:demo-04",
+              "minute": 0
+            },
+            {
+              "team": "B",
+              "scorer": "r:demo-11",
+              "assist": "r:demo-06",
+              "minute": 15
+            },
+            {
+              "team": "A",
+              "scorer": "r:demo-04",
+              "assist": "",
+              "minute": 30
+            },
+            {
+              "team": "B",
+              "scorer": "r:demo-06",
+              "assist": "r:demo-09",
+              "minute": 45
+            }
+          ]
+        }
+      ],
+      "status": "finished"
+    },
+    {
+      "date": "2026-10-09",
+      "format": 2,
+      "teams": {
+        "A": [
+          {
+            "id": "r:demo-08",
+            "name": "Hugo"
+          },
+          {
+            "id": "r:demo-14",
+            "name": "Nando"
+          },
+          {
+            "id": "r:demo-15",
+            "name": "Otto"
+          },
+          {
+            "id": "r:demo-03",
+            "name": "Cadu"
+          },
+          {
+            "id": "r:demo-01",
+            "name": "Atlas"
+          },
+          {
+            "id": "r:demo-13",
+            "name": "Miro"
+          }
+        ],
+        "B": [
+          {
+            "id": "r:demo-11",
+            "name": "Kiko"
+          },
+          {
+            "id": "r:demo-02",
+            "name": "Bento"
+          },
+          {
+            "id": "r:demo-07",
+            "name": "Giba"
+          },
+          {
+            "id": "r:demo-10",
+            "name": "José"
+          },
+          {
+            "id": "r:demo-04",
+            "name": "Dino"
+          },
+          {
+            "id": "r:demo-06",
+            "name": "Félix"
+          }
+        ]
+      },
+      "games": [
+        {
+          "pair": "AB",
+          "start": "19:00",
+          "end": "20:00",
+          "events": [
+            {
+              "team": "A",
+              "scorer": "r:demo-08",
+              "assist": "r:demo-14",
+              "minute": 5
+            },
+            {
+              "team": "A",
+              "scorer": "r:demo-14",
+              "assist": "r:demo-15",
+              "minute": 10
+            },
+            {
+              "team": "A",
+              "scorer": "r:demo-15",
+              "assist": "",
+              "minute": 20
+            },
+            {
+              "team": "B",
+              "scorer": "r:demo-11",
+              "assist": "r:demo-02",
+              "minute": 30
+            },
+            {
+              "team": "B",
+              "scorer": "r:demo-02",
+              "assist": "r:demo-07",
+              "minute": 40
+            },
+            {
+              "team": "A",
+              "scorer": "r:demo-03",
+              "assist": "",
+              "minute": 50
+            }
+          ]
+        }
+      ],
+      "status": "finished"
+    },
+    {
+      "date": "2026-10-16",
+      "format": 2,
+      "teams": {
+        "A": [
+          {
+            "id": "r:demo-06",
+            "name": "Félix"
+          },
+          {
+            "id": "r:demo-10",
+            "name": "José"
+          },
+          {
+            "id": "r:demo-09",
+            "name": "Ícaro"
+          },
+          {
+            "id": "r:demo-07",
+            "name": "Giba"
+          },
+          {
+            "id": "r:demo-11",
+            "name": "Kiko"
+          },
+          {
+            "id": "r:demo-13",
+            "name": "Miro"
+          }
+        ],
+        "B": [
+          {
+            "id": "r:demo-03",
+            "name": "Cadu"
+          },
+          {
+            "id": "r:demo-12",
+            "name": "Léo"
+          },
+          {
+            "id": "r:demo-04",
+            "name": "Dino"
+          },
+          {
+            "id": "r:demo-14",
+            "name": "Nando"
+          },
+          {
+            "id": "r:demo-02",
+            "name": "Bento"
+          },
+          {
+            "id": "r:demo-01",
+            "name": "Atlas"
+          }
+        ]
+      },
+      "games": [
+        {
+          "pair": "AB",
+          "start": "19:00",
+          "end": "20:00",
+          "events": [
+            {
+              "team": "B",
+              "scorer": "r:demo-03",
+              "assist": "r:demo-12",
+              "minute": 3
+            },
+            {
+              "team": "B",
+              "scorer": "r:demo-12",
+              "assist": "r:demo-04",
+              "minute": 15
+            },
+            {
+              "team": "B",
+              "scorer": "r:demo-04",
+              "assist": "",
+              "minute": 30
+            },
+            {
+              "team": "B",
+              "scorer": "r:demo-14",
+              "assist": "r:demo-02",
+              "minute": 45
+            }
+          ]
+        }
+      ],
+      "status": "finished"
+    },
+    {
+      "date": "2026-10-23",
+      "format": 2,
+      "teams": {
+        "A": [
+          {
+            "id": "r:demo-11",
+            "name": "Kiko"
+          },
+          {
+            "id": "r:demo-13",
+            "name": "Miro"
+          },
+          {
+            "id": "r:demo-07",
+            "name": "Giba"
+          },
+          {
+            "id": "r:demo-12",
+            "name": "Léo"
+          },
+          {
+            "id": "r:demo-03",
+            "name": "Cadu"
+          },
+          {
+            "id": "r:demo-15",
+            "name": "Otto"
+          }
+        ],
+        "B": [
+          {
+            "id": "r:demo-09",
+            "name": "Ícaro"
+          },
+          {
+            "id": "r:demo-14",
+            "name": "Nando"
+          },
+          {
+            "id": "r:demo-02",
+            "name": "Bento"
+          },
+          {
+            "id": "r:demo-01",
+            "name": "Atlas"
+          },
+          {
+            "id": "r:demo-06",
+            "name": "Félix"
+          },
+          {
+            "id": "r:demo-08",
+            "name": "Hugo"
+          }
+        ]
+      },
+      "games": [
+        {
+          "pair": "AB",
+          "start": "19:00",
+          "end": "20:00",
+          "events": [
+            {
+              "team": "A",
+              "scorer": "r:demo-11",
+              "assist": "r:demo-13",
+              "minute": 4
+            },
+            {
+              "team": "B",
+              "scorer": "r:demo-09",
+              "assist": "r:demo-14",
+              "minute": 8
+            },
+            {
+              "team": "B",
+              "scorer": "r:demo-14",
+              "assist": "",
+              "minute": 12
+            },
+            {
+              "team": "A",
+              "scorer": "r:demo-13",
+              "assist": "r:demo-07",
+              "minute": 16
+            },
+            {
+              "team": "A",
+              "scorer": "r:demo-07",
+              "assist": "r:demo-12",
+              "minute": 20
+            },
+            {
+              "team": "B",
+              "scorer": "r:demo-02",
+              "assist": "",
+              "minute": 24
+            },
+            {
+              "team": "B",
+              "scorer": "r:demo-01",
+              "assist": "r:demo-06",
+              "minute": 28
+            }
+          ]
+        }
+      ],
+      "status": "finished"
+    },
+    {
+      "date": "2026-10-30",
+      "format": 2,
+      "teams": {
+        "A": [
+          {
+            "id": "r:demo-04",
+            "name": "Dino"
+          },
+          {
+            "id": "r:demo-07",
+            "name": "Giba"
+          },
+          {
+            "id": "r:demo-09",
+            "name": "Ícaro"
+          },
+          {
+            "id": "r:demo-02",
+            "name": "Bento"
+          },
+          {
+            "id": "r:demo-12",
+            "name": "Léo"
+          },
+          {
+            "id": "r:demo-11",
+            "name": "Kiko"
+          }
+        ],
+        "B": [
+          {
+            "id": "r:demo-14",
+            "name": "Nando"
+          },
+          {
+            "id": "r:demo-08",
+            "name": "Hugo"
+          },
+          {
+            "id": "r:demo-05",
+            "name": "Elo"
+          },
+          {
+            "id": "r:demo-06",
+            "name": "Félix"
+          },
+          {
+            "id": "r:demo-13",
+            "name": "Miro"
+          },
+          {
+            "id": "r:demo-10",
+            "name": "José"
+          }
+        ]
+      },
+      "games": [
+        {
+          "pair": "AB",
+          "start": "19:00",
+          "end": "20:00",
+          "events": [
+            {
+              "team": "A",
+              "scorer": "r:demo-04",
+              "assist": "r:demo-07",
+              "minute": 10
+            },
+            {
+              "team": "A",
+              "scorer": "r:demo-07",
+              "assist": "r:demo-09",
+              "minute": 20
+            },
+            {
+              "team": "B",
+              "scorer": "r:demo-14",
+              "assist": "",
+              "minute": 30
+            },
+            {
+              "team": "A",
+              "scorer": "r:demo-09",
+              "assist": "r:demo-02",
+              "minute": 40
+            },
+            {
+              "team": "B",
+              "scorer": "r:demo-08",
+              "assist": "r:demo-05",
+              "minute": 50
+            },
+            {
+              "team": "B",
+              "scorer": "r:demo-05",
+              "assist": "",
+              "minute": 60
+            }
+          ]
+        }
+      ],
+      "status": "finished"
+    },
+    {
+      "date": "2026-11-06",
+      "format": 2,
+      "teams": {
+        "A": [
+          {
+            "id": "r:demo-10",
+            "name": "José"
+          },
+          {
+            "id": "r:demo-02",
+            "name": "Bento"
+          },
+          {
+            "id": "r:demo-04",
+            "name": "Dino"
+          },
+          {
+            "id": "r:demo-06",
+            "name": "Félix"
+          },
+          {
+            "id": "r:demo-13",
+            "name": "Miro"
+          },
+          {
+            "id": "r:demo-09",
+            "name": "Ícaro"
+          }
+        ],
+        "B": [
+          {
+            "id": "r:demo-03",
+            "name": "Cadu"
+          },
+          {
+            "id": "r:demo-07",
+            "name": "Giba"
+          },
+          {
+            "id": "r:demo-08",
+            "name": "Hugo"
+          },
+          {
+            "id": "r:demo-14",
+            "name": "Nando"
+          },
+          {
+            "id": "r:demo-15",
+            "name": "Otto"
+          },
+          {
+            "id": "r:demo-11",
+            "name": "Kiko"
+          }
+        ]
+      },
+      "games": [
+        {
+          "pair": "AB",
+          "start": "19:00",
+          "end": "20:00",
+          "events": [
+            {
+              "team": "A",
+              "scorer": "r:demo-10",
+              "assist": "r:demo-02",
+              "minute": 12
+            },
+            {
+              "team": "A",
+              "scorer": "r:demo-10",
+              "assist": "r:demo-04",
+              "minute": 23
+            },
+            {
+              "team": "A",
+              "scorer": "r:demo-10",
+              "assist": "",
+              "minute": 34
+            },
+            {
+              "team": "A",
+              "scorer": "r:demo-10",
+              "assist": "r:demo-13",
+              "minute": 56
+            }
+          ]
+        }
+      ],
+      "status": "finished"
+    }
+  ]
+}

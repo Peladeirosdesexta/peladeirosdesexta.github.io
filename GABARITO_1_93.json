@@ -1,0 +1,1474 @@
+{
+  "players": {
+    "r:demo-01": {
+      "j": 5,
+      "v": 3,
+      "e": 0,
+      "d": 2,
+      "g": 1,
+      "a": 0,
+      "pts": 9,
+      "sg": 3,
+      "maxPts": 15
+    },
+    "r:demo-02": {
+      "j": 8,
+      "v": 3,
+      "e": 2,
+      "d": 3,
+      "g": 2,
+      "a": 4,
+      "pts": 11,
+      "sg": 4,
+      "maxPts": 24
+    },
+    "r:demo-03": {
+      "j": 9,
+      "v": 4,
+      "e": 2,
+      "d": 3,
+      "g": 2,
+      "a": 1,
+      "pts": 14,
+      "sg": 1,
+      "maxPts": 27
+    },
+    "r:demo-04": {
+      "j": 9,
+      "v": 4,
+      "e": 3,
+      "d": 2,
+      "g": 6,
+      "a": 6,
+      "pts": 15,
+      "sg": 10,
+      "maxPts": 27
+    },
+    "r:demo-05": {
+      "j": 6,
+      "v": 3,
+      "e": 3,
+      "d": 0,
+      "g": 1,
+      "a": 1,
+      "pts": 12,
+      "sg": 6,
+      "maxPts": 18
+    },
+    "r:demo-06": {
+      "j": 8,
+      "v": 2,
+      "e": 3,
+      "d": 3,
+      "g": 1,
+      "a": 3,
+      "pts": 9,
+      "sg": -3,
+      "maxPts": 24
+    },
+    "r:demo-07": {
+      "j": 7,
+      "v": 0,
+      "e": 2,
+      "d": 5,
+      "g": 2,
+      "a": 3,
+      "pts": 2,
+      "sg": -14,
+      "maxPts": 21
+    },
+    "r:demo-08": {
+      "j": 7,
+      "v": 3,
+      "e": 3,
+      "d": 1,
+      "g": 3,
+      "a": 1,
+      "pts": 12,
+      "sg": 0,
+      "maxPts": 21
+    },
+    "r:demo-09": {
+      "j": 9,
+      "v": 4,
+      "e": 3,
+      "d": 2,
+      "g": 4,
+      "a": 3,
+      "pts": 15,
+      "sg": 3,
+      "maxPts": 27
+    },
+    "r:demo-10": {
+      "j": 8,
+      "v": 1,
+      "e": 3,
+      "d": 4,
+      "g": 5,
+      "a": 0,
+      "pts": 6,
+      "sg": -7,
+      "maxPts": 24
+    },
+    "r:demo-11": {
+      "j": 10,
+      "v": 1,
+      "e": 3,
+      "d": 6,
+      "g": 4,
+      "a": 0,
+      "pts": 6,
+      "sg": -13,
+      "maxPts": 30
+    },
+    "r:demo-12": {
+      "j": 8,
+      "v": 2,
+      "e": 3,
+      "d": 3,
+      "g": 2,
+      "a": 2,
+      "pts": 9,
+      "sg": 3,
+      "maxPts": 24
+    },
+    "r:demo-13": {
+      "j": 9,
+      "v": 4,
+      "e": 2,
+      "d": 3,
+      "g": 2,
+      "a": 3,
+      "pts": 14,
+      "sg": 3,
+      "maxPts": 27
+    },
+    "r:demo-14": {
+      "j": 10,
+      "v": 5,
+      "e": 3,
+      "d": 2,
+      "g": 6,
+      "a": 3,
+      "pts": 18,
+      "sg": 7,
+      "maxPts": 30
+    },
+    "r:demo-15": {
+      "j": 7,
+      "v": 3,
+      "e": 1,
+      "d": 3,
+      "g": 2,
+      "a": 1,
+      "pts": 10,
+      "sg": -3,
+      "maxPts": 21
+    },
+    "r:demo-16": {
+      "j": 0,
+      "v": 0,
+      "e": 0,
+      "d": 0,
+      "g": 0,
+      "a": 0,
+      "pts": 0,
+      "sg": 0,
+      "maxPts": 0
+    }
+  },
+  "matches": [
+    {
+      "date": "2026-09-04",
+      "score": [
+        3,
+        2
+      ],
+      "iep": 100.0,
+      "liderA": 15,
+      "liderB": 15,
+      "empate": 30,
+      "anatomy": {
+        "A": {
+          "ties": 1,
+          "turns": 1
+        },
+        "B": {
+          "ties": 1,
+          "turns": 1
+        }
+      }
+    },
+    {
+      "date": "2026-09-11",
+      "score": [
+        0,
+        0
+      ],
+      "iep": 100.0,
+      "liderA": 0,
+      "liderB": 0,
+      "empate": 60,
+      "anatomy": {
+        "A": {
+          "ties": 0,
+          "turns": 0
+        },
+        "B": {
+          "ties": 0,
+          "turns": 0
+        }
+      }
+    },
+    {
+      "date": "2026-09-18",
+      "score": [
+        3,
+        0
+      ],
+      "iep": 87.08333333333333,
+      "liderA": 52,
+      "liderB": 0,
+      "empate": 8,
+      "anatomy": {
+        "A": {
+          "ties": 0,
+          "turns": 0
+        },
+        "B": {
+          "ties": 0,
+          "turns": 0
+        }
+      }
+    },
+    {
+      "date": "2026-09-25",
+      "score": [
+        1,
+        3
+      ],
+      "iep": 58.333333333333336,
+      "liderA": 0,
+      "liderB": 58,
+      "empate": 2,
+      "anatomy": {
+        "A": {
+          "ties": 0,
+          "turns": 0
+        },
+        "B": {
+          "ties": 0,
+          "turns": 0
+        }
+      }
+    },
+    {
+      "date": "2026-10-02",
+      "score": [
+        2,
+        2
+      ],
+      "iep": 100.0,
+      "liderA": 30,
+      "liderB": 0,
+      "empate": 30,
+      "anatomy": {
+        "A": {
+          "ties": 0,
+          "turns": 0
+        },
+        "B": {
+          "ties": 2,
+          "turns": 0
+        }
+      }
+    },
+    {
+      "date": "2026-10-09",
+      "score": [
+        4,
+        2
+      ],
+      "iep": 79.16666666666667,
+      "liderA": 55,
+      "liderB": 0,
+      "empate": 5,
+      "anatomy": {
+        "A": {
+          "ties": 0,
+          "turns": 0
+        },
+        "B": {
+          "ties": 0,
+          "turns": 0
+        }
+      }
+    },
+    {
+      "date": "2026-10-16",
+      "score": [
+        0,
+        4
+      ],
+      "iep": 62.5,
+      "liderA": 0,
+      "liderB": 57,
+      "empate": 3,
+      "anatomy": {
+        "A": {
+          "ties": 0,
+          "turns": 0
+        },
+        "B": {
+          "ties": 0,
+          "turns": 0
+        }
+      }
+    },
+    {
+      "date": "2026-10-23",
+      "score": [
+        3,
+        4
+      ],
+      "iep": 100.0,
+      "liderA": 8,
+      "liderB": 36,
+      "empate": 16,
+      "anatomy": {
+        "A": {
+          "ties": 1,
+          "turns": 1
+        },
+        "B": {
+          "ties": 2,
+          "turns": 2
+        }
+      }
+    },
+    {
+      "date": "2026-10-30",
+      "score": [
+        3,
+        3
+      ],
+      "iep": 91.66666666666667,
+      "liderA": 50,
+      "liderB": 0,
+      "empate": 10,
+      "anatomy": {
+        "A": {
+          "ties": 0,
+          "turns": 0
+        },
+        "B": {
+          "ties": 1,
+          "turns": 0
+        }
+      }
+    },
+    {
+      "date": "2026-11-06",
+      "score": [
+        4,
+        0
+      ],
+      "iep": 72.08333333333333,
+      "liderA": 48,
+      "liderB": 0,
+      "empate": 12,
+      "anatomy": {
+        "A": {
+          "ties": 0,
+          "turns": 0
+        },
+        "B": {
+          "ties": 0,
+          "turns": 0
+        }
+      }
+    }
+  ],
+  "zero": {
+    "r:demo-01": 5,
+    "r:demo-02": 10.5,
+    "r:demo-03": 8.5,
+    "r:demo-04": 24.5,
+    "r:demo-05": 5.0,
+    "r:demo-06": 9.5,
+    "r:demo-07": 11.5,
+    "r:demo-08": 13.5,
+    "r:demo-09": 16.0,
+    "r:demo-10": 10,
+    "r:demo-11": 15,
+    "r:demo-12": 11.0,
+    "r:demo-13": 14.0,
+    "r:demo-14": 22.0,
+    "r:demo-15": 6.5
+  },
+  "defense": {
+    "r:demo-01": {
+      "j": 5,
+      "gc": 11,
+      "zero": 1,
+      "first": 107,
+      "longest": 194,
+      "last": 2
+    },
+    "r:demo-02": {
+      "j": 8,
+      "gc": 18,
+      "zero": 2,
+      "first": 181,
+      "longest": 333,
+      "last": 5
+    },
+    "r:demo-03": {
+      "j": 9,
+      "gc": 18,
+      "zero": 2,
+      "first": 268,
+      "longest": 358,
+      "last": 4
+    },
+    "r:demo-04": {
+      "j": 9,
+      "gc": 13,
+      "zero": 4,
+      "first": 355,
+      "longest": 425,
+      "last": 6
+    },
+    "r:demo-05": {
+      "j": 6,
+      "gc": 8,
+      "zero": 2,
+      "first": 220,
+      "longest": 265,
+      "last": 2
+    },
+    "r:demo-06": {
+      "j": 8,
+      "gc": 19,
+      "zero": 2,
+      "first": 144,
+      "longest": 303,
+      "last": 2
+    },
+    "r:demo-07": {
+      "j": 7,
+      "gc": 22,
+      "zero": 1,
+      "first": 126,
+      "longest": 218,
+      "last": 6
+    },
+    "r:demo-08": {
+      "j": 7,
+      "gc": 16,
+      "zero": 1,
+      "first": 131,
+      "longest": 237,
+      "last": 1
+    },
+    "r:demo-09": {
+      "j": 9,
+      "gc": 17,
+      "zero": 3,
+      "first": 234,
+      "longest": 378,
+      "last": 3
+    },
+    "r:demo-10": {
+      "j": 8,
+      "gc": 19,
+      "zero": 2,
+      "first": 163,
+      "longest": 292,
+      "last": 4
+    },
+    "r:demo-11": {
+      "j": 10,
+      "gc": 28,
+      "zero": 1,
+      "first": 191,
+      "longest": 343,
+      "last": 8
+    },
+    "r:demo-12": {
+      "j": 8,
+      "gc": 15,
+      "zero": 3,
+      "first": 240,
+      "longest": 355,
+      "last": 4
+    },
+    "r:demo-13": {
+      "j": 9,
+      "gc": 20,
+      "zero": 2,
+      "first": 188,
+      "longest": 330,
+      "last": 1
+    },
+    "r:demo-14": {
+      "j": 10,
+      "gc": 18,
+      "zero": 3,
+      "first": 301,
+      "longest": 417,
+      "last": 3
+    },
+    "r:demo-15": {
+      "j": 7,
+      "gc": 16,
+      "zero": 1,
+      "first": 193,
+      "longest": 268,
+      "last": 3
+    }
+  },
+  "records": [
+    {
+      "date": "2026-09-04",
+      "id": "r:demo-09",
+      "label": "Gols",
+      "value": 1,
+      "old": 0,
+      "type": "Marca inicial"
+    },
+    {
+      "date": "2026-09-04",
+      "id": "r:demo-08",
+      "label": "Gols",
+      "value": 1,
+      "old": 0,
+      "type": "Marca inicial"
+    },
+    {
+      "date": "2026-09-04",
+      "id": "r:demo-13",
+      "label": "Gols",
+      "value": 1,
+      "old": 0,
+      "type": "Marca inicial"
+    },
+    {
+      "date": "2026-09-04",
+      "id": "r:demo-11",
+      "label": "Gols",
+      "value": 1,
+      "old": 0,
+      "type": "Marca inicial"
+    },
+    {
+      "date": "2026-09-04",
+      "id": "r:demo-04",
+      "label": "Gols",
+      "value": 1,
+      "old": 0,
+      "type": "Marca inicial"
+    },
+    {
+      "date": "2026-09-04",
+      "id": "r:demo-08",
+      "label": "Assistências",
+      "value": 1,
+      "old": 0,
+      "type": "Marca inicial"
+    },
+    {
+      "date": "2026-09-04",
+      "id": "r:demo-13",
+      "label": "Assistências",
+      "value": 1,
+      "old": 0,
+      "type": "Marca inicial"
+    },
+    {
+      "date": "2026-09-04",
+      "id": "r:demo-03",
+      "label": "Assistências",
+      "value": 1,
+      "old": 0,
+      "type": "Marca inicial"
+    },
+    {
+      "date": "2026-09-04",
+      "id": "r:demo-04",
+      "label": "Assistências",
+      "value": 1,
+      "old": 0,
+      "type": "Marca inicial"
+    },
+    {
+      "date": "2026-09-04",
+      "id": "r:demo-08",
+      "label": "G+A",
+      "value": 2,
+      "old": 0,
+      "type": "Marca inicial"
+    },
+    {
+      "date": "2026-09-04",
+      "id": "r:demo-13",
+      "label": "G+A",
+      "value": 2,
+      "old": 0,
+      "type": "Marca inicial"
+    },
+    {
+      "date": "2026-09-04",
+      "id": "r:demo-04",
+      "label": "G+A",
+      "value": 2,
+      "old": 0,
+      "type": "Marca inicial"
+    },
+    {
+      "date": "2026-09-18",
+      "id": "r:demo-14",
+      "label": "Gols",
+      "value": 1,
+      "old": 1,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-09-18",
+      "id": "r:demo-09",
+      "label": "Gols",
+      "value": 1,
+      "old": 1,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-09-18",
+      "id": "r:demo-04",
+      "label": "Gols",
+      "value": 1,
+      "old": 1,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-09-18",
+      "id": "r:demo-09",
+      "label": "Assistências",
+      "value": 1,
+      "old": 1,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-09-18",
+      "id": "r:demo-04",
+      "label": "Assistências",
+      "value": 1,
+      "old": 1,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-09-18",
+      "id": "r:demo-09",
+      "label": "G+A",
+      "value": 2,
+      "old": 2,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-09-18",
+      "id": "r:demo-04",
+      "label": "G+A",
+      "value": 2,
+      "old": 2,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-09-25",
+      "id": "r:demo-10",
+      "label": "Gols",
+      "value": 1,
+      "old": 1,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-09-25",
+      "id": "r:demo-15",
+      "label": "Gols",
+      "value": 1,
+      "old": 1,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-09-25",
+      "id": "r:demo-14",
+      "label": "Gols",
+      "value": 1,
+      "old": 1,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-09-25",
+      "id": "r:demo-04",
+      "label": "Gols",
+      "value": 1,
+      "old": 1,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-09-25",
+      "id": "r:demo-06",
+      "label": "Assistências",
+      "value": 1,
+      "old": 1,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-09-25",
+      "id": "r:demo-14",
+      "label": "Assistências",
+      "value": 1,
+      "old": 1,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-09-25",
+      "id": "r:demo-04",
+      "label": "Assistências",
+      "value": 1,
+      "old": 1,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-09-25",
+      "id": "r:demo-14",
+      "label": "G+A",
+      "value": 2,
+      "old": 2,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-09-25",
+      "id": "r:demo-04",
+      "label": "G+A",
+      "value": 2,
+      "old": 2,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-10-02",
+      "id": "r:demo-12",
+      "label": "Gols",
+      "value": 1,
+      "old": 1,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-10-02",
+      "id": "r:demo-04",
+      "label": "Gols",
+      "value": 1,
+      "old": 1,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-10-02",
+      "id": "r:demo-11",
+      "label": "Gols",
+      "value": 1,
+      "old": 1,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-10-02",
+      "id": "r:demo-06",
+      "label": "Gols",
+      "value": 1,
+      "old": 1,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-10-02",
+      "id": "r:demo-04",
+      "label": "Assistências",
+      "value": 1,
+      "old": 1,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-10-02",
+      "id": "r:demo-06",
+      "label": "Assistências",
+      "value": 1,
+      "old": 1,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-10-02",
+      "id": "r:demo-09",
+      "label": "Assistências",
+      "value": 1,
+      "old": 1,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-10-02",
+      "id": "r:demo-04",
+      "label": "G+A",
+      "value": 2,
+      "old": 2,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-10-02",
+      "id": "r:demo-06",
+      "label": "G+A",
+      "value": 2,
+      "old": 2,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-10-09",
+      "id": "r:demo-08",
+      "label": "Gols",
+      "value": 1,
+      "old": 1,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-10-09",
+      "id": "r:demo-14",
+      "label": "Gols",
+      "value": 1,
+      "old": 1,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-10-09",
+      "id": "r:demo-15",
+      "label": "Gols",
+      "value": 1,
+      "old": 1,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-10-09",
+      "id": "r:demo-03",
+      "label": "Gols",
+      "value": 1,
+      "old": 1,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-10-09",
+      "id": "r:demo-11",
+      "label": "Gols",
+      "value": 1,
+      "old": 1,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-10-09",
+      "id": "r:demo-02",
+      "label": "Gols",
+      "value": 1,
+      "old": 1,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-10-09",
+      "id": "r:demo-14",
+      "label": "Assistências",
+      "value": 1,
+      "old": 1,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-10-09",
+      "id": "r:demo-15",
+      "label": "Assistências",
+      "value": 1,
+      "old": 1,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-10-09",
+      "id": "r:demo-02",
+      "label": "Assistências",
+      "value": 1,
+      "old": 1,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-10-09",
+      "id": "r:demo-07",
+      "label": "Assistências",
+      "value": 1,
+      "old": 1,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-10-09",
+      "id": "r:demo-14",
+      "label": "G+A",
+      "value": 2,
+      "old": 2,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-10-09",
+      "id": "r:demo-15",
+      "label": "G+A",
+      "value": 2,
+      "old": 2,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-10-09",
+      "id": "r:demo-02",
+      "label": "G+A",
+      "value": 2,
+      "old": 2,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-10-16",
+      "id": "r:demo-03",
+      "label": "Gols",
+      "value": 1,
+      "old": 1,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-10-16",
+      "id": "r:demo-12",
+      "label": "Gols",
+      "value": 1,
+      "old": 1,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-10-16",
+      "id": "r:demo-04",
+      "label": "Gols",
+      "value": 1,
+      "old": 1,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-10-16",
+      "id": "r:demo-14",
+      "label": "Gols",
+      "value": 1,
+      "old": 1,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-10-16",
+      "id": "r:demo-12",
+      "label": "Assistências",
+      "value": 1,
+      "old": 1,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-10-16",
+      "id": "r:demo-04",
+      "label": "Assistências",
+      "value": 1,
+      "old": 1,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-10-16",
+      "id": "r:demo-02",
+      "label": "Assistências",
+      "value": 1,
+      "old": 1,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-10-16",
+      "id": "r:demo-12",
+      "label": "G+A",
+      "value": 2,
+      "old": 2,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-10-16",
+      "id": "r:demo-04",
+      "label": "G+A",
+      "value": 2,
+      "old": 2,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-10-23",
+      "id": "r:demo-11",
+      "label": "Gols",
+      "value": 1,
+      "old": 1,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-10-23",
+      "id": "r:demo-13",
+      "label": "Gols",
+      "value": 1,
+      "old": 1,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-10-23",
+      "id": "r:demo-07",
+      "label": "Gols",
+      "value": 1,
+      "old": 1,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-10-23",
+      "id": "r:demo-09",
+      "label": "Gols",
+      "value": 1,
+      "old": 1,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-10-23",
+      "id": "r:demo-14",
+      "label": "Gols",
+      "value": 1,
+      "old": 1,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-10-23",
+      "id": "r:demo-02",
+      "label": "Gols",
+      "value": 1,
+      "old": 1,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-10-23",
+      "id": "r:demo-01",
+      "label": "Gols",
+      "value": 1,
+      "old": 1,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-10-23",
+      "id": "r:demo-13",
+      "label": "Assistências",
+      "value": 1,
+      "old": 1,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-10-23",
+      "id": "r:demo-07",
+      "label": "Assistências",
+      "value": 1,
+      "old": 1,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-10-23",
+      "id": "r:demo-12",
+      "label": "Assistências",
+      "value": 1,
+      "old": 1,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-10-23",
+      "id": "r:demo-14",
+      "label": "Assistências",
+      "value": 1,
+      "old": 1,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-10-23",
+      "id": "r:demo-06",
+      "label": "Assistências",
+      "value": 1,
+      "old": 1,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-10-23",
+      "id": "r:demo-13",
+      "label": "G+A",
+      "value": 2,
+      "old": 2,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-10-23",
+      "id": "r:demo-07",
+      "label": "G+A",
+      "value": 2,
+      "old": 2,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-10-23",
+      "id": "r:demo-14",
+      "label": "G+A",
+      "value": 2,
+      "old": 2,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-10-30",
+      "id": "r:demo-04",
+      "label": "Gols",
+      "value": 1,
+      "old": 1,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-10-30",
+      "id": "r:demo-07",
+      "label": "Gols",
+      "value": 1,
+      "old": 1,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-10-30",
+      "id": "r:demo-09",
+      "label": "Gols",
+      "value": 1,
+      "old": 1,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-10-30",
+      "id": "r:demo-14",
+      "label": "Gols",
+      "value": 1,
+      "old": 1,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-10-30",
+      "id": "r:demo-08",
+      "label": "Gols",
+      "value": 1,
+      "old": 1,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-10-30",
+      "id": "r:demo-05",
+      "label": "Gols",
+      "value": 1,
+      "old": 1,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-10-30",
+      "id": "r:demo-07",
+      "label": "Assistências",
+      "value": 1,
+      "old": 1,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-10-30",
+      "id": "r:demo-09",
+      "label": "Assistências",
+      "value": 1,
+      "old": 1,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-10-30",
+      "id": "r:demo-02",
+      "label": "Assistências",
+      "value": 1,
+      "old": 1,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-10-30",
+      "id": "r:demo-05",
+      "label": "Assistências",
+      "value": 1,
+      "old": 1,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-10-30",
+      "id": "r:demo-07",
+      "label": "G+A",
+      "value": 2,
+      "old": 2,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-10-30",
+      "id": "r:demo-09",
+      "label": "G+A",
+      "value": 2,
+      "old": 2,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-10-30",
+      "id": "r:demo-05",
+      "label": "G+A",
+      "value": 2,
+      "old": 2,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-11-06",
+      "id": "r:demo-10",
+      "label": "Gols",
+      "value": 4,
+      "old": 1,
+      "type": "Quebrado"
+    },
+    {
+      "date": "2026-11-06",
+      "id": "r:demo-02",
+      "label": "Assistências",
+      "value": 1,
+      "old": 1,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-11-06",
+      "id": "r:demo-04",
+      "label": "Assistências",
+      "value": 1,
+      "old": 1,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-11-06",
+      "id": "r:demo-13",
+      "label": "Assistências",
+      "value": 1,
+      "old": 1,
+      "type": "Igualado"
+    },
+    {
+      "date": "2026-11-06",
+      "id": "r:demo-10",
+      "label": "G+A",
+      "value": 4,
+      "old": 2,
+      "type": "Quebrado"
+    }
+  ],
+  "assist_pairs": [
+    {
+      "ids": [
+        "r:demo-01",
+        "r:demo-06"
+      ],
+      "n": 1
+    },
+    {
+      "ids": [
+        "r:demo-02",
+        "r:demo-07"
+      ],
+      "n": 1
+    },
+    {
+      "ids": [
+        "r:demo-02",
+        "r:demo-09"
+      ],
+      "n": 1
+    },
+    {
+      "ids": [
+        "r:demo-02",
+        "r:demo-10"
+      ],
+      "n": 1
+    },
+    {
+      "ids": [
+        "r:demo-02",
+        "r:demo-11"
+      ],
+      "n": 1
+    },
+    {
+      "ids": [
+        "r:demo-02",
+        "r:demo-14"
+      ],
+      "n": 1
+    },
+    {
+      "ids": [
+        "r:demo-03",
+        "r:demo-12"
+      ],
+      "n": 1
+    },
+    {
+      "ids": [
+        "r:demo-03",
+        "r:demo-13"
+      ],
+      "n": 1
+    },
+    {
+      "ids": [
+        "r:demo-04",
+        "r:demo-07"
+      ],
+      "n": 1
+    },
+    {
+      "ids": [
+        "r:demo-04",
+        "r:demo-09"
+      ],
+      "n": 1
+    },
+    {
+      "ids": [
+        "r:demo-04",
+        "r:demo-10"
+      ],
+      "n": 1
+    },
+    {
+      "ids": [
+        "r:demo-04",
+        "r:demo-11"
+      ],
+      "n": 1
+    },
+    {
+      "ids": [
+        "r:demo-04",
+        "r:demo-12"
+      ],
+      "n": 2
+    },
+    {
+      "ids": [
+        "r:demo-04",
+        "r:demo-14"
+      ],
+      "n": 1
+    },
+    {
+      "ids": [
+        "r:demo-05",
+        "r:demo-08"
+      ],
+      "n": 1
+    },
+    {
+      "ids": [
+        "r:demo-06",
+        "r:demo-09"
+      ],
+      "n": 1
+    },
+    {
+      "ids": [
+        "r:demo-06",
+        "r:demo-10"
+      ],
+      "n": 1
+    },
+    {
+      "ids": [
+        "r:demo-06",
+        "r:demo-11"
+      ],
+      "n": 1
+    },
+    {
+      "ids": [
+        "r:demo-07",
+        "r:demo-09"
+      ],
+      "n": 1
+    },
+    {
+      "ids": [
+        "r:demo-07",
+        "r:demo-12"
+      ],
+      "n": 1
+    },
+    {
+      "ids": [
+        "r:demo-07",
+        "r:demo-13"
+      ],
+      "n": 1
+    },
+    {
+      "ids": [
+        "r:demo-08",
+        "r:demo-09"
+      ],
+      "n": 1
+    },
+    {
+      "ids": [
+        "r:demo-08",
+        "r:demo-13"
+      ],
+      "n": 1
+    },
+    {
+      "ids": [
+        "r:demo-08",
+        "r:demo-14"
+      ],
+      "n": 1
+    },
+    {
+      "ids": [
+        "r:demo-09",
+        "r:demo-14"
+      ],
+      "n": 2
+    },
+    {
+      "ids": [
+        "r:demo-10",
+        "r:demo-13"
+      ],
+      "n": 1
+    },
+    {
+      "ids": [
+        "r:demo-11",
+        "r:demo-13"
+      ],
+      "n": 1
+    },
+    {
+      "ids": [
+        "r:demo-14",
+        "r:demo-15"
+      ],
+      "n": 2
+    }
+  ],
+  "totals": {
+    "rounds": 10,
+    "players": 16,
+    "goals": 43,
+    "assists": 31,
+    "record": 4
+  }
+}

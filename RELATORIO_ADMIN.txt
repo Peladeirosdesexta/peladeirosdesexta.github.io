@@ -1,0 +1,1 @@
+PASS: owner delegation, linked/unlinked accounts, revoke, stale role, no self demotion, player cannot delegate, empty state.

@@ -1,0 +1,24 @@
+AION | KIT DE AUDITORIA 1.93
+
+PARA O ADMINISTRADOR
+1. Importe AION_SIMULACAO_1_93_10_JOGOS.json em Meus grupos > Simular campeonato (teste).
+2. Os dez jogos são fictícios e ficam apenas na demonstração local. Nenhum arquivo deste kit deve ser publicado no GitHub ou no Firebase.
+3. A base contém 16 jogadores (Paco nunca jogou), 43 gols, 31 assistências e uma partida 0 x 0.
+4. Última partida: 06/11/2026, Time A 4 x 0 Time B. José fez os 4 gols aos 12, 23, 34 e 56 min. Marca anterior: 1 gol. Duração: 60 min. IEP: 72,083333%; liderança A: 48 min; empate: 12 min; liderança B: 0 min.
+
+PARA AUDITORIA TÉCNICA (opcional para o administrador)
+O gabarito foi gerado separadamente por gerar_simulacao.py, em Python, sem chamar o motor do AION. verificar.py extrai as funções do index.html do ZIP entregue e compara os resultados com esse gabarito. Requer Python 3 e Node.js.
+Comandos, na pasta descompactada:
+  python verificar.py caminho/AION_1_93_TESTE.zip
+  python -m pip install playwright
+  python -m playwright install chromium
+  python testar_roles.py caminho/AION_1_93_TESTE.zip
+  python testar_resume.py caminho/AION_1_93_TESTE.zip
+Os dois últimos utilizam Chromium e um banco simulado, sem rede. Se Chromium já estiver instalado, a variável AION_CHROMIUM pode indicar seu executável.
+O teste do motor salva RELATORIO_MOTOR.json; as duas suítes de navegador imprimem seus resultados. O código é extraído por marcadores de funções da versão 1.93; se versões futuras mudarem os nomes ou a estrutura, ajuste o extrator antes de testar. Não altere o gabarito para acomodar divergências sem revisar a regra esportiva.
+
+RESULTADOS DA EXECUÇÃO ATUAL
+304/304 verificações do motor aprovadas. Suítes de administração e retomada aprovadas no navegador simulado. Os relatórios estão incluídos.
+
+LIMITES
+Não é teste de produção, nem valida as regras do Firebase, autenticação real, permissões no servidor, sincronização entre dispositivos, envio ao WhatsApp, visual de todas as telas, backups ou carga. O teste de retomada usa estado persistido em memória simulada, não reinício real de dispositivo. O conjunto de dez partidas contém somente dois times. Não substitui os testes de três times ou das demais regras. As regras de defesa aqui verificadas são as implementadas na versão, incluindo a elegibilidade de 45% e os gols a partir do minuto 45 para a janela final; não constitui auditoria independente da equivalência com o Excel histórico.
