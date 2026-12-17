@@ -1,0 +1,26 @@
+name: AION — Auditoria do motor
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Sintaxe, gabarito e carga sintética
+        run: python3 tools/audit.py index.html AION_RELATORIO_CI.json
+      - name: Guardar relatório
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: aion-audit
+          path: AION_RELATORIO_CI.json
+          if-no-files-found: warn
