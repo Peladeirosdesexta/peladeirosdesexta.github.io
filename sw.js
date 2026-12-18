@@ -1,6 +1,5 @@
-const CACHE='peladeiros-v4-00-teste';
-const CORE=['./','index.html','dados.js','manifest.json','manifest.json?v=400','aion-192.png','aion-512.png'];
-self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE.map(url=>new Request(url,{cache:'reload'})))).then(()=>self.skipWaiting())));
-self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.startsWith('peladeiros-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
-async function serve283(req){const url=new URL(req.url),root=new URL('./',self.registration.scope),page=url.pathname===root.pathname||url.pathname===new URL('index.html',root).pathname;const check=url.searchParams.has('aion-check');try{const r=await fetch(req,{cache:'no-store'});if(r.status>=500&&!check)throw Error('Servidor indisponível');return r;}catch{if(check)return new Response('Servidor indisponível',{status:503});const cache=await caches.open(CACHE),path=url.pathname;let hit=await cache.match(req);if(!hit&&page)hit=await cache.match(new URL('index.html',root));if(!hit&&CORE.some(x=>new URL(x,root).pathname===path))hit=await cache.match(req,{ignoreSearch:true});return hit||new Response('Sem conexão e sem cópia local.',{status:503,headers:{'Content-Type':'text/plain; charset=utf-8'}});}}
-self.addEventListener('fetch',e=>{if(new URL(e.request.url).origin===location.origin&&e.request.method==='GET')e.respondWith(serve283(e.request));});
+// AION 4.30 — private pilot: no persistent copy of the app shell in Cache Storage.
+self.addEventListener('install',e=>e.waitUntil(self.skipWaiting()));
+self.addEventListener('activate',e=>e.waitUntil((async()=>{for(const key of await caches.keys())if(key.startsWith('peladeiros-'))await caches.delete(key);await self.clients.claim();})()));
+async function serve410(req){try{return await fetch(req,{cache:'no-store',credentials:'same-origin'});}catch{return new Response('Ambiente privado: conexão necessária para reabrir o AION.',{status:503,headers:{'Content-Type':'text/plain; charset=utf-8','Cache-Control':'no-store','X-AION-Offline':'1'}});}}
+self.addEventListener('fetch',e=>{if(new URL(e.request.url).origin===location.origin&&e.request.method==='GET')e.respondWith(serve410(e.request));});
