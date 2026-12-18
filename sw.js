@@ -1,4 +1,4 @@
-// AION 4.50 — private pilot: no persistent copy of the app shell in Cache Storage.
+// AION 4.51 — private pilot: no persistent copy of the app shell in Cache Storage.
 self.addEventListener('install',e=>e.waitUntil(self.skipWaiting()));
 self.addEventListener('activate',e=>e.waitUntil((async()=>{for(const key of await caches.keys())if(key.startsWith('peladeiros-'))await caches.delete(key);await self.clients.claim();})()));
 async function serve410(req){try{return await fetch(req,{cache:'no-store',credentials:'same-origin'});}catch{return new Response('Ambiente privado: conexão necessária para reabrir o AION.',{status:503,headers:{'Content-Type':'text/plain; charset=utf-8','Cache-Control':'no-store','X-AION-Offline':'1'}});}}
